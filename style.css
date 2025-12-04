@@ -1,0 +1,17 @@
+.devoir{
+    width: 400px;
+    height: 200px;
+    background-color: white;
+    padding: 4px;
+    border-radius: 30px;
+    border: 1px rgb(82, 80, 80) solid;
+    padding: 4px;
+    /* box-shadow: 6px 0 0 4PX; */
+}
+.Bass{
+    display: flex;
+    gap: 30px;
+    padding: 8px;
+    justify-content: center;
+    align-items: center;
+}
